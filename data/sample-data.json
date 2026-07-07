@@ -1,0 +1,177 @@
+{
+  "meta": {
+    "version": 1,
+    "description": "Consulting Book of Work data store"
+  },
+  "consultants": [
+    {
+      "id": "con-1",
+      "name": "Ava Thompson",
+      "role": "Engagement Lead",
+      "email": "ava.thompson@example.com",
+      "skills": ["Strategy", "Change Management"]
+    },
+    {
+      "id": "con-2",
+      "name": "Marcus Lee",
+      "role": "Senior Consultant",
+      "email": "marcus.lee@example.com",
+      "skills": ["Data Analytics", "Process Improvement"]
+    },
+    {
+      "id": "con-3",
+      "name": "Priya Nair",
+      "role": "Technical Architect",
+      "email": "priya.nair@example.com",
+      "skills": ["Cloud Architecture", "Integration"]
+    },
+    {
+      "id": "con-4",
+      "name": "Diego Fernandez",
+      "role": "Business Analyst",
+      "email": "diego.fernandez@example.com",
+      "skills": ["Requirements", "Financial Modeling"]
+    }
+  ],
+  "stakeholders": [
+    {
+      "id": "sh-1",
+      "name": "Linda Park",
+      "organization": "Northwind Retail",
+      "role": "VP Operations",
+      "email": "linda.park@northwind.example"
+    },
+    {
+      "id": "sh-2",
+      "name": "Robert Chen",
+      "organization": "Northwind Retail",
+      "role": "CIO",
+      "email": "robert.chen@northwind.example"
+    },
+    {
+      "id": "sh-3",
+      "name": "Sofia Ricci",
+      "organization": "Atlas Health Group",
+      "role": "Director of Strategy",
+      "email": "sofia.ricci@atlashealth.example"
+    }
+  ],
+  "engagements": [
+    {
+      "id": "eng-1",
+      "name": "Supply Chain Optimization",
+      "client": "Northwind Retail",
+      "status": "ongoing",
+      "startDate": "2026-05-01",
+      "endDate": "2026-08-15",
+      "budget": 250000,
+      "description": "Redesign distribution network and inventory planning to reduce lead times.",
+      "consultantIds": ["con-1", "con-2"],
+      "stakeholderIds": ["sh-1", "sh-2"]
+    },
+    {
+      "id": "eng-2",
+      "name": "Cloud Migration Phase 2",
+      "client": "Atlas Health Group",
+      "status": "planned",
+      "startDate": "2026-08-01",
+      "endDate": "2026-11-30",
+      "budget": 400000,
+      "description": "Migrate remaining on-prem workloads to cloud infrastructure.",
+      "consultantIds": ["con-3"],
+      "stakeholderIds": ["sh-3"]
+    },
+    {
+      "id": "eng-3",
+      "name": "Financial Reporting Overhaul",
+      "client": "Northwind Retail",
+      "status": "completed",
+      "startDate": "2026-01-10",
+      "endDate": "2026-04-20",
+      "budget": 180000,
+      "description": "Rebuild monthly financial close and reporting process.",
+      "consultantIds": ["con-4"],
+      "stakeholderIds": ["sh-2"]
+    },
+    {
+      "id": "eng-4",
+      "name": "Patient Intake Process Redesign",
+      "client": "Atlas Health Group",
+      "status": "on-hold",
+      "startDate": "2026-06-15",
+      "endDate": "2026-09-01",
+      "budget": 120000,
+      "description": "Streamline patient intake workflow and reduce wait times.",
+      "consultantIds": ["con-1"],
+      "stakeholderIds": ["sh-3"]
+    },
+    {
+      "id": "eng-5",
+      "name": "Data Governance Framework",
+      "client": "Northwind Retail",
+      "status": "planned",
+      "startDate": "2026-09-15",
+      "endDate": "2027-01-31",
+      "budget": 300000,
+      "description": "Establish enterprise data governance policies and stewardship model.",
+      "consultantIds": ["con-2", "con-3"],
+      "stakeholderIds": ["sh-1"]
+    }
+  ],
+  "backlog": [
+    {
+      "id": "bl-1",
+      "title": "Warehouse WMS integration",
+      "description": "Integrate new warehouse management system with ERP.",
+      "priority": "high",
+      "status": "in-progress",
+      "engagementId": "eng-1",
+      "createdDate": "2026-05-05"
+    },
+    {
+      "id": "bl-2",
+      "title": "Vendor scorecard dashboard",
+      "description": "Build supplier performance scorecard for procurement team.",
+      "priority": "medium",
+      "status": "not-started",
+      "engagementId": "eng-1",
+      "createdDate": "2026-05-12"
+    },
+    {
+      "id": "bl-3",
+      "title": "Cloud cost governance model",
+      "description": "Define tagging and chargeback model prior to migration.",
+      "priority": "high",
+      "status": "not-started",
+      "engagementId": "eng-2",
+      "createdDate": "2026-06-01"
+    },
+    {
+      "id": "bl-4",
+      "title": "Executive steering deck template",
+      "description": "Standard template for monthly steering committee updates.",
+      "priority": "low",
+      "status": "done",
+      "engagementId": null,
+      "createdDate": "2026-03-01"
+    },
+    {
+      "id": "bl-5",
+      "title": "Data catalog tool evaluation",
+      "description": "Evaluate and shortlist data catalog tooling options.",
+      "priority": "medium",
+      "status": "not-started",
+      "engagementId": "eng-5",
+      "createdDate": "2026-06-20"
+    },
+    {
+      "id": "bl-6",
+      "title": "New consultant onboarding guide",
+      "description": "Internal playbook for onboarding new consultants onto engagements.",
+      "priority": "low",
+      "status": "in-progress",
+      "engagementId": null,
+      "createdDate": "2026-02-15"
+    }
+  ]
+}

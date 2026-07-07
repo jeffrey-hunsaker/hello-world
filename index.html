@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Consulting Book of Work</title>
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="topbar-left">
+    <h1>Book of Work</h1>
+    <nav class="tabs" id="tabs">
+      <button class="tab active" data-view="dashboard">Dashboard</button>
+      <button class="tab" data-view="engagements">Engagements</button>
+      <button class="tab" data-view="backlog">Backlog</button>
+      <button class="tab" data-view="consultants">Consultants</button>
+      <button class="tab" data-view="stakeholders">Stakeholders</button>
+    </nav>
+  </div>
+  <div class="topbar-right">
+    <span id="fileStatus" class="file-status">Using browser storage</span>
+    <div class="file-controls">
+      <button id="btnOpenFile" title="Open a JSON data file from disk">Open File</button>
+      <button id="btnSaveFile" title="Save to the connected file">Save</button>
+      <button id="btnExport" title="Download current data as JSON">Export</button>
+      <label class="file-import-label" title="Load a JSON data file">
+        Import
+        <input type="file" id="importInput" accept="application/json" hidden>
+      </label>
+      <button id="btnSample" title="Reset to bundled sample data">Load Sample</button>
+    </div>
+  </div>
+</header>
+
+<main id="app">
+  <!-- Dashboard -->
+  <section id="view-dashboard" class="view active">
+    <div class="stats-row" id="statsRow"></div>
+    <div class="panel">
+      <div class="panel-header">
+        <h2>Engagement Timeline</h2>
+        <div class="gantt-filters" id="ganttFilters"></div>
+      </div>
+      <div id="ganttChart" class="gantt-chart"></div>
+    </div>
+  </section>
+
+  <!-- Engagements -->
+  <section id="view-engagements" class="view">
+    <div class="panel">
+      <div class="panel-header">
+        <h2>Engagements</h2>
+        <button class="btn-primary" id="btnAddEngagement">+ New Engagement</button>
+      </div>
+      <table class="data-table" id="table-engagements">
+        <thead><tr>
+          <th>Name</th><th>Client</th><th>Status</th><th>Start</th><th>End</th><th>Consultants</th><th></th>
+        </tr></thead>
+        <tbody></tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- Backlog -->
+  <section id="view-backlog" class="view">
+    <div class="panel">
+      <div class="panel-header">
+        <h2>Backlog</h2>
+        <button class="btn-primary" id="btnAddBacklog">+ New Backlog Item</button>
+      </div>
+      <table class="data-table" id="table-backlog">
+        <thead><tr>
+          <th>Title</th><th>Priority</th><th>Status</th><th>Engagement</th><th>Created</th><th></th>
+        </tr></thead>
+        <tbody></tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- Consultants -->
+  <section id="view-consultants" class="view">
+    <div class="panel">
+      <div class="panel-header">
+        <h2>Consultants</h2>
+        <button class="btn-primary" id="btnAddConsultant">+ New Consultant</button>
+      </div>
+      <table class="data-table" id="table-consultants">
+        <thead><tr>
+          <th>Name</th><th>Role</th><th>Email</th><th>Skills</th><th>Engagements</th><th></th>
+        </tr></thead>
+        <tbody></tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- Stakeholders -->
+  <section id="view-stakeholders" class="view">
+    <div class="panel">
+      <div class="panel-header">
+        <h2>Stakeholders</h2>
+        <button class="btn-primary" id="btnAddStakeholder">+ New Stakeholder</button>
+      </div>
+      <table class="data-table" id="table-stakeholders">
+        <thead><tr>
+          <th>Name</th><th>Organization</th><th>Role</th><th>Email</th><th>Engagements</th><th></th>
+        </tr></thead>
+        <tbody></tbody>
+      </table>
+    </div>
+  </section>
+</main>
+
+<!-- Modal overlay used for forms and detail drill-down -->
+<div id="modalOverlay" class="modal-overlay hidden">
+  <div class="modal" id="modal">
+    <div class="modal-header">
+      <h3 id="modalTitle"></h3>
+      <button class="modal-close" id="modalClose">&times;</button>
+    </div>
+    <div class="modal-body" id="modalBody"></div>
+  </div>
+</div>
+
+<div id="toast" class="toast hidden"></div>
+
+<script src="js/app.js"></script>
+</body>
+</html>
