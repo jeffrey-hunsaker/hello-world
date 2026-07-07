@@ -1,17 +1,78 @@
 :root {
   --bg: #f4f6f9;
   --panel-bg: #ffffff;
+  --surface: #ffffff;
   --border: #dde3ea;
   --text: #1f2937;
   --text-muted: #6b7280;
   --primary: #2563eb;
   --primary-dark: #1d4ed8;
   --danger: #dc2626;
+  --danger-bg-hover: #fef2f2;
+  --row-hover: rgba(15, 23, 42, 0.035);
   --planned: #64748b;
   --ongoing: #16a34a;
   --completed: #94a3b8;
   --onhold: #d97706;
   --radius: 8px;
+  color-scheme: light dark;
+}
+
+:root[data-theme="dark"] { color-scheme: dark; }
+:root[data-theme="light"] { color-scheme: light; }
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #10151d;
+    --panel-bg: #171f2b;
+    --surface: #1e2733;
+    --border: #2b3542;
+    --text: #e6e9ef;
+    --text-muted: #93a0b3;
+    --primary: #5b8def;
+    --primary-dark: #7fa6f2;
+    --danger: #f37272;
+    --danger-bg-hover: rgba(243, 114, 114, 0.12);
+    --row-hover: rgba(255, 255, 255, 0.04);
+    --planned: #7c8aa0;
+    --ongoing: #34c288;
+    --completed: #5b6b80;
+    --onhold: #e0a83e;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #10151d;
+  --panel-bg: #171f2b;
+  --surface: #1e2733;
+  --border: #2b3542;
+  --text: #e6e9ef;
+  --text-muted: #93a0b3;
+  --primary: #5b8def;
+  --primary-dark: #7fa6f2;
+  --danger: #f37272;
+  --danger-bg-hover: rgba(243, 114, 114, 0.12);
+  --row-hover: rgba(255, 255, 255, 0.04);
+  --planned: #7c8aa0;
+  --ongoing: #34c288;
+  --completed: #5b6b80;
+  --onhold: #e0a83e;
+}
+:root[data-theme="light"] {
+  --bg: #f4f6f9;
+  --panel-bg: #ffffff;
+  --surface: #ffffff;
+  --border: #dde3ea;
+  --text: #1f2937;
+  --text-muted: #6b7280;
+  --primary: #2563eb;
+  --primary-dark: #1d4ed8;
+  --danger: #dc2626;
+  --danger-bg-hover: #fef2f2;
+  --row-hover: rgba(15, 23, 42, 0.035);
+  --planned: #64748b;
+  --ongoing: #16a34a;
+  --completed: #94a3b8;
+  --onhold: #d97706;
 }
 
 * { box-sizing: border-box; }
@@ -57,7 +118,8 @@ body {
   font-size: 13px;
   padding: 6px 10px;
   border: 1px solid var(--border);
-  background: #fff;
+  background: var(--surface);
+  color: var(--text);
   border-radius: 6px;
   cursor: pointer;
 }
@@ -98,7 +160,7 @@ main#app { padding: 20px; max-width: 1200px; margin: 0 auto; }
 .btn-primary:hover { background: var(--primary-dark); }
 
 .btn-secondary {
-  background: #fff;
+  background: var(--surface);
   color: var(--text);
   border: 1px solid var(--border);
   padding: 8px 14px;
@@ -109,7 +171,7 @@ main#app { padding: 20px; max-width: 1200px; margin: 0 auto; }
 .btn-secondary:hover { background: var(--bg); }
 
 .btn-danger {
-  background: #fff;
+  background: var(--surface);
   color: var(--danger);
   border: 1px solid var(--danger);
   padding: 6px 10px;
@@ -117,7 +179,7 @@ main#app { padding: 20px; max-width: 1200px; margin: 0 auto; }
   cursor: pointer;
   font-size: 12px;
 }
-.btn-danger:hover { background: #fef2f2; }
+.btn-danger:hover { background: var(--danger-bg-hover); }
 
 .stats-row {
   display: grid;
@@ -142,7 +204,7 @@ main#app { padding: 20px; max-width: 1200px; margin: 0 auto; }
   vertical-align: top;
 }
 .data-table th { color: var(--text-muted); font-weight: 600; font-size: 12px; text-transform: uppercase; }
-.data-table tbody tr:hover { background: #fafbfc; }
+.data-table tbody tr:hover { background: var(--row-hover); }
 .row-actions { display: flex; gap: 6px; }
 .link-btn {
   background: none;
@@ -182,17 +244,14 @@ main#app { padding: 20px; max-width: 1200px; margin: 0 auto; }
   border-bottom: 1px solid var(--border);
   min-width: 700px;
 }
-.gantt-months-labels {
-  display: grid;
-  grid-auto-flow: column;
-  grid-auto-columns: minmax(80px, 1fr);
-}
 .gantt-month-label {
-  padding: 6px 4px;
+  position: absolute;
+  top: 0;
+  padding: 6px 0 0 4px;
   font-size: 11px;
   color: var(--text-muted);
   border-left: 1px solid var(--border);
-  text-align: center;
+  white-space: nowrap;
 }
 .gantt-row {
   display: grid;
@@ -260,7 +319,7 @@ main#app { padding: 20px; max-width: 1200px; margin: 0 auto; }
 }
 .modal-overlay.hidden { display: none; }
 .modal {
-  background: #fff;
+  background: var(--surface);
   border-radius: var(--radius);
   width: 100%;
   max-width: 640px;
