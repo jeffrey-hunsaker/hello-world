@@ -1,0 +1,421 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		C754877E85DECFA3F5269097 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF82C26A2DA6D767F987C757 /* ContentView.swift */; };
+		ECD37166AFBC4E4E828388E3 /* MassGuideApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 12F86B3341A519A0FEB9B43A /* MassGuideApp.swift */; };
+		E689E6AA3A2BA03DF25C669B /* AppSettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = 04D23ACCD5DDB8A21D3EC774 /* AppSettings.swift */; };
+		8B10D3E29B287E5BD3EA4DF9 /* LectionarySeedData.swift in Sources */ = {isa = PBXBuildFile; fileRef = E84B2ABDD752C00048315DF7 /* LectionarySeedData.swift */; };
+		D8754BAAE70358C056A76AA2 /* LiturgicalCalendar.swift in Sources */ = {isa = PBXBuildFile; fileRef = AC08B8807C704F3F022647D5 /* LiturgicalCalendar.swift */; };
+		2ECF5170558B7E7349086E76 /* OrderOfMassData.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3EF022AA92AF8DE7CBA72E80 /* OrderOfMassData.swift */; };
+		B71A5067F140103E270D1A88 /* ReadingModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 32BDA7B2E4EB545077C5A591 /* ReadingModels.swift */; };
+		2B8D50E00C26BB4B65623B17 /* LectionaryStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = BE1EF7ECB94BF7F919B3CF33 /* LectionaryStore.swift */; };
+		DF6D4BF26834E4B2EC9D1A18 /* ScriptureTextService.swift in Sources */ = {isa = PBXBuildFile; fileRef = BAF55124E6C3667BDCC0AC8F /* ScriptureTextService.swift */; };
+		216D8B5441731C478361AE69 /* USCCBReadingsService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 50E608F321877F81149BC2B7 /* USCCBReadingsService.swift */; };
+		8DC762B2AB413ABB391F1F04 /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0BE392591F88C2196A382FCF /* HomeView.swift */; };
+		DBA23707ACF50B95518A185F /* MassWalkthroughView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 06280D588D81378423409B83 /* MassWalkthroughView.swift */; };
+		F00CA104F0B08D1CE6C90F9A /* ReadingTextView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D3937BC66EE3BC4431ED40D8 /* ReadingTextView.swift */; };
+		F21B3E3EA1E360C2D44BFD5D /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D75F638EEC9C3C50FF7FC969 /* SettingsView.swift */; };
+		52F008B6BB0B22B1D6B722E4 /* SundayDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BD4F6000F888339705D2364A /* SundayDetailView.swift */; };
+		00EFC52D483FB5BE9CED548A /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 8A9E1DFE44CE2C38C359BE2D /* Assets.xcassets */; };
+		7C401F424DB3E30BDD4D075A /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = E6811327B15A78A260BC51AD /* Preview Assets.xcassets */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		BF82C26A2DA6D767F987C757 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		12F86B3341A519A0FEB9B43A /* MassGuideApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MassGuideApp.swift; sourceTree = "<group>"; };
+		04D23ACCD5DDB8A21D3EC774 /* AppSettings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppSettings.swift; sourceTree = "<group>"; };
+		E84B2ABDD752C00048315DF7 /* LectionarySeedData.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LectionarySeedData.swift; sourceTree = "<group>"; };
+		AC08B8807C704F3F022647D5 /* LiturgicalCalendar.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LiturgicalCalendar.swift; sourceTree = "<group>"; };
+		3EF022AA92AF8DE7CBA72E80 /* OrderOfMassData.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OrderOfMassData.swift; sourceTree = "<group>"; };
+		32BDA7B2E4EB545077C5A591 /* ReadingModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReadingModels.swift; sourceTree = "<group>"; };
+		BE1EF7ECB94BF7F919B3CF33 /* LectionaryStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LectionaryStore.swift; sourceTree = "<group>"; };
+		BAF55124E6C3667BDCC0AC8F /* ScriptureTextService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScriptureTextService.swift; sourceTree = "<group>"; };
+		50E608F321877F81149BC2B7 /* USCCBReadingsService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = USCCBReadingsService.swift; sourceTree = "<group>"; };
+		0BE392591F88C2196A382FCF /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+		06280D588D81378423409B83 /* MassWalkthroughView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MassWalkthroughView.swift; sourceTree = "<group>"; };
+		D3937BC66EE3BC4431ED40D8 /* ReadingTextView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReadingTextView.swift; sourceTree = "<group>"; };
+		D75F638EEC9C3C50FF7FC969 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		BD4F6000F888339705D2364A /* SundayDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SundayDetailView.swift; sourceTree = "<group>"; };
+		8A9E1DFE44CE2C38C359BE2D /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		E6811327B15A78A260BC51AD /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
+		C19CC425425E17ED3747F230 /* MassGuide.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = MassGuide.app; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		9C1E89E462263C82E6C3BBEA /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		008E19E404FC320B0E20D988 = {
+			isa = PBXGroup;
+			children = (
+				D711E0B359DD4938880045B2 /* MassGuide */,
+				3596A02737DA5613DE5F1C72 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		D711E0B359DD4938880045B2 /* MassGuide */ = {
+			isa = PBXGroup;
+			children = (
+				12F86B3341A519A0FEB9B43A /* MassGuideApp.swift */,
+				BF82C26A2DA6D767F987C757 /* ContentView.swift */,
+				1575D54239E7070DB12D240A /* Models */,
+				BBA91E8AE7099DF4847D8172 /* Services */,
+				CB5EFD411BA6544C370D0BCB /* Views */,
+				8A9E1DFE44CE2C38C359BE2D /* Assets.xcassets */,
+				D170ABBA388C9216D542E9B0 /* Preview Content */,
+			);
+			path = MassGuide;
+			sourceTree = "<group>";
+		};
+		1575D54239E7070DB12D240A /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				04D23ACCD5DDB8A21D3EC774 /* AppSettings.swift */,
+				E84B2ABDD752C00048315DF7 /* LectionarySeedData.swift */,
+				AC08B8807C704F3F022647D5 /* LiturgicalCalendar.swift */,
+				3EF022AA92AF8DE7CBA72E80 /* OrderOfMassData.swift */,
+				32BDA7B2E4EB545077C5A591 /* ReadingModels.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		BBA91E8AE7099DF4847D8172 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				BE1EF7ECB94BF7F919B3CF33 /* LectionaryStore.swift */,
+				BAF55124E6C3667BDCC0AC8F /* ScriptureTextService.swift */,
+				50E608F321877F81149BC2B7 /* USCCBReadingsService.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		CB5EFD411BA6544C370D0BCB /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				0BE392591F88C2196A382FCF /* HomeView.swift */,
+				06280D588D81378423409B83 /* MassWalkthroughView.swift */,
+				D3937BC66EE3BC4431ED40D8 /* ReadingTextView.swift */,
+				D75F638EEC9C3C50FF7FC969 /* SettingsView.swift */,
+				BD4F6000F888339705D2364A /* SundayDetailView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		D170ABBA388C9216D542E9B0 /* Preview Content */ = {
+			isa = PBXGroup;
+			children = (
+				E6811327B15A78A260BC51AD /* Preview Assets.xcassets */,
+			);
+			path = "Preview Content";
+			sourceTree = "<group>";
+		};
+		3596A02737DA5613DE5F1C72 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				C19CC425425E17ED3747F230 /* MassGuide.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		CA293DA37F21C96EAC0DBC8F /* MassGuide */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 57E05E70821C20B18A08008A /* Build configuration list for PBXNativeTarget "MassGuide" */;
+			buildPhases = (
+				19161B492FCFBBE5D4D02EC3 /* Sources */,
+				9C1E89E462263C82E6C3BBEA /* Frameworks */,
+				773EF699F8CABDAD72618237 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = MassGuide;
+			productName = MassGuide;
+			productReference = C19CC425425E17ED3747F230 /* MassGuide.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		394B2D8C524014E990939D0D /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1520;
+				LastUpgradeCheck = 1520;
+				TargetAttributes = {
+					CA293DA37F21C96EAC0DBC8F = {
+						CreatedOnToolsVersion = 15.2;
+					};
+				};
+			};
+			buildConfigurationList = A550294B9B8F59AAB1A1CE52 /* Build configuration list for PBXProject "MassGuide" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 008E19E404FC320B0E20D988;
+			productRefGroup = 3596A02737DA5613DE5F1C72 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				CA293DA37F21C96EAC0DBC8F /* MassGuide */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		773EF699F8CABDAD72618237 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				7C401F424DB3E30BDD4D075A /* Preview Assets.xcassets in Resources */,
+				00EFC52D483FB5BE9CED548A /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		19161B492FCFBBE5D4D02EC3 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C754877E85DECFA3F5269097 /* ContentView.swift in Sources */,
+				ECD37166AFBC4E4E828388E3 /* MassGuideApp.swift in Sources */,
+				E689E6AA3A2BA03DF25C669B /* AppSettings.swift in Sources */,
+				8B10D3E29B287E5BD3EA4DF9 /* LectionarySeedData.swift in Sources */,
+				D8754BAAE70358C056A76AA2 /* LiturgicalCalendar.swift in Sources */,
+				2ECF5170558B7E7349086E76 /* OrderOfMassData.swift in Sources */,
+				B71A5067F140103E270D1A88 /* ReadingModels.swift in Sources */,
+				2B8D50E00C26BB4B65623B17 /* LectionaryStore.swift in Sources */,
+				DF6D4BF26834E4B2EC9D1A18 /* ScriptureTextService.swift in Sources */,
+				216D8B5441731C478361AE69 /* USCCBReadingsService.swift in Sources */,
+				8DC762B2AB413ABB391F1F04 /* HomeView.swift in Sources */,
+				DBA23707ACF50B95518A185F /* MassWalkthroughView.swift in Sources */,
+				F00CA104F0B08D1CE6C90F9A /* ReadingTextView.swift in Sources */,
+				F21B3E3EA1E360C2D44BFD5D /* SettingsView.swift in Sources */,
+				52F008B6BB0B22B1D6B722E4 /* SundayDetailView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		271EF674DA17D60F64AD0607 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		19BEDB586FAA4AC6D26F5A46 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		34AA160645AC182B82491771 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"MassGuide/Preview Content\"";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.jeffreyhunsaker.MassGuide;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		043F5F2742D5D4E7A4ED9FA3 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"MassGuide/Preview Content\"";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.jeffreyhunsaker.MassGuide;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		A550294B9B8F59AAB1A1CE52 /* Build configuration list for PBXProject "MassGuide" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				271EF674DA17D60F64AD0607 /* Debug */,
+				19BEDB586FAA4AC6D26F5A46 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		57E05E70821C20B18A08008A /* Build configuration list for PBXNativeTarget "MassGuide" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				34AA160645AC182B82491771 /* Debug */,
+				043F5F2742D5D4E7A4ED9FA3 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 394B2D8C524014E990939D0D /* Project object */;
+}
